@@ -56,11 +56,10 @@ td
 
 Slo no | Name | Roll no | USN
 -- | -- | -- | --
-1 | qq | 123 | 1
-2 | w | 1234 | 1
-3 | wq | 1234 | 1
-4 | qq | 1234 | 1
-5 | qq | 1234 | 1
+1 | Kartik.A.Rathod| 2509| 01fe26bcv009
+2 | Niranjanmurthy.Khilare| 2511 | 01fe26bcv011
+3 | Mansi.Kembi | 2524 | 01fe26bcv061
+
 
 
 
