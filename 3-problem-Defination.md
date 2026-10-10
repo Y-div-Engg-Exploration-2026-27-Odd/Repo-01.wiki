@@ -1,15 +1,29 @@
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
-Design a semi-automatic shoe polishing machine.The machine should be lightweight,portable,and user-friendly.Achieving high efficiency by polishing faster than manual effort, ensuring user-friendliness so it needs no technical knowledge to operate, maintaining portability so it can be easily moved within a lab or home, guaranteeing safety with zero risk of damage to the shoe or injury to the user, and keeping the design affordable through low manufacturing cost.The machine should be able to polish atleast one shoe per cycle(30-40sec) staying within the budget of ₹1,500–2,000, operating safely on a standard 12V DC power supply to avoid high-voltage shocks, fitting within a maximum footprint of 40cm × 40cm.The machine should work continuously for a full demonstration session.Machine should be able to clean and shine shoes without manual scrubbing.Detecting the presence of a shoe placed inside, securing it firmly in place, and it should not release excess polish if the shoe is already sufficiently coated.Buffing and shining the leather through brush rotation and friction.The machine should alert or stop automatically once the polishing cycle is complete.
---
-
-
-
-
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+  | Questions | Answers
+-- | -- | --
+1 | How does the machine know when to start and stop automatically? | It utilizes infrared (IR) proximity sensors or photoelectric switches. When a user inserts their foot, the beam is interrupted, triggering the controller to start the motors. A pre-programmed timer cuts the power after the cycle ends.
+2 | What mechanism prevents the machine from applying too much polish? | The machine uses a solenoid valve or a mechanical pressure-valve dispenser. It releases a strictly metered dose (e.g., 0.5 ml) per cycle, ensuring the shoe is not oversaturated
+3 | Can the same machine polish both black and brown shoes? | Standard commercial models use dual-sided sections with dedicated brushes and separate polish dispensers for black and neutral/brown creams to prevent color cross-contamination
+4 | What safety features are integrated into the machine? | It features an auto-shutoff thermal overload protector on the motor to prevent overheating, and a torque-limiter that stops the brushes immediately if excessive pressure is applied, preventing foot injuries.
+5 | How does the machine handle different shoe sizes and shapes without crushing them? | The machine uses spring-loaded brush mounts or flexible suspension systems. When a user inserts their foot, the brushes physically yield and conform to the contours of that specific shoe size, applying uniform pressure without exerting excessive force.
+6 | What happens if someone wears canvas sneakers or suede shoes? Will the machine damage them? | Coarse nylon cleaning brushes can fray suede and fabric. Advanced commercial models feature a manual selector switch or a visual warning label advising users to only use the machine on smooth leather, synthetic leather, or vinyl shoes
+7 | How is the waste dirt and old polish managed inside the machine? | The base of the housing includes a removable rubber collection mat directly beneath the cleaning brushes. This catches falling dirt, dust, and dried polish flakes, allowing maintenance staff to slide it out and clean it easily.
+8 | Why are DC motors generally preferred over AC motors for the brush rotation? | DC motors offer high startup torque and excellent speed control. This allows the machine to maintain a steady rotation speed even when the user presses their shoe firmly against the brush, preventing the motor from stalling under heavy friction.
+9 | How does the machine ensure the shoe polish does not dry up and clog the dispensing nozzle? | The machine utilizes a sealed air-tight cartridge system alongside a specialized non-drip rubber nozzle tip. The pressure from the electromechanical valve keeps the cream moving, preventing air exposure that causes solidification
+10 | What type of maintenance does the automatic shoe polishing machine require? | It requires regular maintenance including refilling the polish reservoir, washing or replacing the microfiber buffing wheels when they become saturated, and emptying the internal dust collection tray.
+11 | Can the machine handle wet shoes during rainy seasons? | No, standard machines are designed for dry dirt. Moisture reduces the effectiveness of the polish and can cause the coarse brushes to smudge mud instead of clearing dust. Users are advised to dry their shoes first.
+12 | How long do the buffing and cleaning brushes last under heavy usage? | High-grade industrial nylon and microfiber brushes typically last between 5,000 to 10,000 polishing cycles before showing wear that requires replacement.
+13 | Is there a risk of the polish staining a user's trousers or socks during operation? | No, the dispenser nozzle is strategically positioned deep inside the lower bay facing downward, and the machine includes clear structural side-guards to confine the spray directly to the lower leather upper of the shoe
+14 | What is the average power consumption of the machine per single polishing cycle? | Because a single cycle only lasts about 60–90 seconds, the energy consumption is very low—typically around 40 to 100 Watts, which is equivalent to running a standard household light bulb for a brief moment.
+15 | How does the machine handle shoe laces to prevent them from getting caught in the spinning brushes? | The machine relies on structural design and safety warnings. The rotating brushes are positioned at an angle that targets the sides and toe of the shoe, and a warning label instructs users to tuck in their laces before insertion.
+16 | What material is typically used for the machine's external housing, and why? | The outer chassis is usually made from heavy-duty ABS plastic or stainless steel. This provides a robust, rust-resistant casing that can withstand accidental kicks, heavy foot traffic, and frequent chemical contact with polish formulas without corroding.
+17 | How does the machine control the exact rotation speed of the brushes? | It uses a Pulse Width Modulation (PWM) controller linked to the main circuit board. This electronic controller regulates the electrical voltage sent to the motor, keeping the brush speed constant regardless of whether light or heavy pressure is applied by the shoe.
+18 | What is the main structural difference between the cleaning brush and the buffing brush? | The cleaning brush uses stiff nylon bristles designed to physically scrape off caked-on dirt and dried mud. The buffing brush uses soft wool or microfiber loops designed to spread the polish evenly and generate the friction needed for a high-gloss shine
+19 | Can an automatic shoe polishing machine handle high-heeled shoes or boots? | Most standard machines are designed for flat shoes (like loafers, oxfords, or sneakers) because the height clearance of the docking bay is limited. Inserting high heels or tall boots is not recommended as they can jam against the upper housing or miss the sensors
+20 | What type of sensor is used if the machine needs to display the remaining polish level? | It uses an ultrasonic distance sensor or an optical sensor mounted inside the cream reservoir tank. When the liquid level drops below a set benchmark, the sensor triggers a flashing LED indicator light on the external dashboard to alert maintenance staff.
 
 <!--EndFragment-->
 </body>
 </html>
-
-
