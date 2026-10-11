@@ -1,7 +1,8 @@
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
+  
+ <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -766,26 +767,26 @@ table.MsoTableGrid
 
 Sl.no | Functions from user perspective | Functions   from designer perspective
 -- | -- | --
-1 |   |  
-2 |   |  
-3 |   |  
-4 |   |  
-5 |   |  
-6 |   |  
-7 |   |  
-8 |   |  
-9 |   |  
-10 |   |  
-11 |   |  
-12 |   |  
-13 |   |  
-14 |   |  
-15 |   |  
-16 |   |  
-17 |   |  
-18 |   |  
-19 |   |  
-20 |   |  
+1 | Place the   shoe easily | Detect shoe   presence
+2 | Start the   cycle with one button | Secure/clamp   shoe
+3 | Hold shoe   steady | Dispense a   metered amount of polish
+4 | Clean shoe   surface | Spread polish   with applicator
+5 | Apply polish   evenly | Buff and shine
+6 | Give a good   shine | Control motion   and timing
+7 | Avoid washing   polish | Regulate polish(stop   excess)
+8 | Alert when   cycle is done | Indicate cycle   complete(buzzer /LED)
+9 | Remove shoe   easily | Convert 12V   DC power into motion
+10 | Carry the   machine easily | Support the   part within the 40*40cm
+11 | Fit different   shoe sizes | Adjust to   shoe shoe size and shape
+12 | Keep hands   clean | Contain polish   drips with tray
+13 | Operate safely | Insulate and   protect electrical parts
+14 | Stop cycle in   an emergency | Provide an   emergency stop switch
+15 | Run quietly | Reduce noise   and vibration
+16 | Clean up   spills easily | Allow easy   cleaning of parts
+17 | Refill polish   simply | Hold the   polish in refillable reservoir
+18 | Show machine’s   status | Display status   with an LED/LCD
+19 | Store compactly | Manage motor   heating for long runs
+20 |keep hands clean| contain polish drips with tray
 
 
 
@@ -793,4 +794,3 @@ Sl.no | Functions from user perspective | Functions   from designer perspective
 </body>
 
 </html>
-
