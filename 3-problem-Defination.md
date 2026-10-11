@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
   
-NEED STATEMENT: SHOE POLISHING MACHINE
+**NEED STATEMENT: SHOE POLISHING MACHINE**
 
 **3.1 QUESTION AND ANSWER**
 
@@ -74,7 +74,7 @@ Components: off-the-shelf parts only, and the machine is built, not bought
 Design a shoe polishing machine that cleans and shines shoes accurately and hygienically. It should be lightweight, easily portable and user-friendly. It must not exceed a footprint of 40 cm × 40 cm and should polish at least one shoe per cycle (30–45 seconds). The budget to build should not exceed ₹1,500–2,000. It should operate safely on a 12V DC power supply and work continuously for a full demonstration session.
 
 
-**3.5 ESTABLISH FUNCTIONS **
+**3.5 ESTABLISH FUNCTIONS**
 
 
 1.Detect shoe presence
