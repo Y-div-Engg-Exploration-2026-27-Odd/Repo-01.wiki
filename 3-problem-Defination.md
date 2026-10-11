@@ -62,21 +62,35 @@ shoe polishing machine is a device designed to clean, polish, and improve the sh
 
 **3.4 IDENTIFY CONSTRAINTS**
 
-Constraints of a Shoe Polishing Machine
-Constraints are the limitations or conditions that must be considered while designing and building the machine.
-1. Cost constraint
-The machine should be affordable and made using budget-friendly materials and components.
-2. Power constraint
-The machine should use an appropriate power supply and consume minimal electricity.
-3. Safety constraint
-Rotating brushes and electrical parts must be properly guarded to prevent injuries and electrical hazards.
-4. Size constraint
-The machine should be compact enough to fit in homes, offices, hotels, and other small spaces.
-5. Material constraint
-The brushes must be suitable for the intended footwear and should not damage the shoe surface.
-6. Time constraint
-The machine should polish shoes quickly and reduce the time required for manual polishing.
+Budget: ₹1,500–2,000
+Power: 12V DC supply
+Size: maximum footprint of 40 cm × 40 cm
+Cycle: at least one shoe per cycle, 30–45 seconds
+Operation: runs continuously for a full demonstration session
+Time: finished within the academic semester
+Components: off-the-shelf parts only, and the machine is built, not bought
 
+**PROBLEM DEFINATION VERSION 1.2**
+Design a shoe polishing machine that cleans and shines shoes accurately and hygienically. It should be lightweight, easily portable and user-friendly. It must not exceed a footprint of 40 cm × 40 cm and should polish at least one shoe per cycle (30–45 seconds). The budget to build should not exceed ₹1,500–2,000. It should operate safely on a 12V DC power supply and work continuously for a full demonstration session.
 
+**3.5 ESTABLISH FUNCTIONS **
+
+1.Detect shoe presence
+
+2.Secure/hold the shoe
+
+3.Apply polish
+
+4.Regulate polish (avoid excess)
+
+5.Buff and shine
+
+6.Control motion/timing
+
+7.Indicate cycle complete
+
+**PROBLEM DEFINITION VERSION 1.3**
+
+Design a semi-automatic shoe polishing machine, which is able to clean and shine shoes accurately and hygienically. The machine should be lightweight, easily portable and user-friendly. The machine must not exceed a footprint of 40cm x 40cm, and should be able to polish at least one shoe per cycle (30–45 seconds each). The budget to build should not exceed Rs. 1,500–2,000. The machine should operate safely on a 12V DC power supply and should work continuously for a full demonstration session. The machine should alert the user once the polishing cycle is complete, and should not dispense excess polish in case the shoe is already sufficiently coated.
 
 
