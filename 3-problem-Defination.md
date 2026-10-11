@@ -29,3 +29,54 @@ NEED STATEMENT: SHOE POLISHING MACHINE
 | 19 | Can an automatic shoe polishing machine handle high-heeled shoes or boots? | Most standard machines are designed for flat shoes (like loafers, oxfords, or sneakers) because the height clearance of the docking bay is limited. Inserting high heels or tall boots is not recommended as they can jam against the upper housing or miss the sensors. | | | yes |
 | 20 | What type of sensor is used if the machine needs to display the remaining polish level? | It uses an ultrasonic distance sensor or an optical sensor mounted inside the cream reservoir tank. When the liquid level drops below a set benchmark, the sensor triggers a flashing LED indicator light on the external dashboard to alert maintenance staff. | | yes | | 
 
+**3.2 BASIC SURVEY AND REQUIREMENTS**
+
+1 Weight of machine The machine should be lightweight and easy to carry.
+2 Number of operations The machine should polish shoes continuously for at least 8–10 operations.
+3 Cost The machine should be built within a minimum budget.
+4 Number of shoes to be polished The machine should polish at least 2 shoes per operation efficiently.
+5 Materials to be used Materials should be durable, lightweight, and non-toxic.
+6 Power consumption The machine should consume minimum electrical power.
+7 Safety The machine should be safe and easy to operate.
+8 Polishing quality The machine should provide uniform and effective polishing.
+9 Maintenance The machine should be easy to clean and maintain.
+10 Time required The machine should polish shoes in less time than manual polishing.
+15 Relay or motor driver Switches the motor on and off
+16 Electrical wires Connects the electrical components
+17 Power switch and fuse Provides switching and electrical protection
+18 Nuts, bolts and washers Fastens the machine components
+19 Shafts and couplings Transmit rotary motion to the brushes
+20 Protective cover Covers moving parts
+
+**3.3 IDENTIFYYING CLIENT'S OBJECTIVES**
+
+High efficiency: polishes at least one shoe per cycle of 30–45 seconds, and works continuously for a full demonstration session
+User-friendliness: simple push-button operation, with an alert (buzzer/LED) when the cycle is complete
+Portability: lightweight, easy to carry, and no larger than 40 cm × 40 cm
+Affordability: build cost within ₹1,500–2,000
+Safety: runs on a 12V DC supply, and doesn't dispense excess polish when the shoe is already coated
+Hygiene and accuracy: cleans and shines shoes accurately and hygienically
+
+**PROBLEM DEFINITION VERSION 1.1**
+shoe polishing machine is a device designed to clean, polish, and improve the shine of shoes with minimum manual effort. The main problem is that polishing shoes manually takes time and effort, and it can produce uneven results.
+
+**3.4 IDENTIFY CONSTRAINTS**
+
+Constraints of a Shoe Polishing Machine
+Constraints are the limitations or conditions that must be considered while designing and building the machine.
+1. Cost constraint
+The machine should be affordable and made using budget-friendly materials and components.
+2. Power constraint
+The machine should use an appropriate power supply and consume minimal electricity.
+3. Safety constraint
+Rotating brushes and electrical parts must be properly guarded to prevent injuries and electrical hazards.
+4. Size constraint
+The machine should be compact enough to fit in homes, offices, hotels, and other small spaces.
+5. Material constraint
+The brushes must be suitable for the intended footwear and should not damage the shoe surface.
+6. Time constraint
+The machine should polish shoes quickly and reduce the time required for manual polishing.
+
+
+
+
